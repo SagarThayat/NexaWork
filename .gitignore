@@ -1,0 +1,14 @@
+# dependencies
+/node_modules
+
+# production
+/build
+
+# environment variables - KABHI COMMIT MAT KARO
+.env
+.env.local
+.env.production
+
+# misc
+.DS_Store
+*.map
